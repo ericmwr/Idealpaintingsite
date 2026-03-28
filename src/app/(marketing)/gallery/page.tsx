@@ -53,10 +53,10 @@ export default function GalleryPage() {
                 <img
                   src={project.image}
                   alt={project.alt}
-                  className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   loading="lazy"
                 />
-                <div className="absolute inset-0 bg-navy/0 group-hover:bg-navy/60 transition-colors duration-300" />
+                <div className="absolute inset-0 bg-transparent group-hover:bg-navy/60 transition-colors duration-300" />
                 <div className="absolute bottom-0 left-0 right-0 p-6">
                   <span className="inline-block bg-orange/90 text-white text-xs font-medium px-3 py-1 rounded-sm mb-2">
                     {project.category}

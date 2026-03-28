@@ -52,13 +52,8 @@ export default function HomePage() {
   return (
     <>
       {/* Hero */}
-      <section className="relative bg-navy min-h-[600px] flex items-center">
-        <img
-          src="/images/showcase/lakehouse-cathedral-hero.jpg"
-          alt="Stunning lakefront home with cathedral ceiling and wood beams"
-          className="absolute inset-0 w-full h-full object-cover"
-        />
-        <div className="absolute inset-0 bg-navy/70" />
+      <section className="relative bg-navy min-h-[600px] flex items-center" style={{ backgroundImage: 'url(/images/showcase/lakehouse-cathedral-hero.jpg)', backgroundSize: 'cover', backgroundPosition: 'center' }}>
+        <div className="absolute inset-0 bg-navy/70" style={{ position: 'absolute', inset: 0 }} />
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 sm:py-32">
           <p className="text-orange font-medium tracking-wide uppercase text-sm mb-4">
             Greater Alpena, MI
